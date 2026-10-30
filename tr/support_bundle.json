@@ -1,0 +1,20 @@
+{
+  "dialog": {
+    "title": "Destek paketi oluştur",
+    "intro": "Vortex günlük dosyalarını, uygulamanın mevcut durumunu ve son çökme dökümlerini tek bir arşivde topluyor. Oturum açma bilgileri pakete dahil edilmez.",
+    "sendTo": "Arşivi, sorunun kısa bir açıklamasıyla birlikte Vortex forumlarında veya Discord üzerinden Vortex ekibine gönderin:",
+    "links": {
+      "forums": "Vortex destek forumu",
+      "discord": "Nexus Mods Discord"
+    },
+    "building": "Destek paketi oluşturuluyor...",
+    "archiveReady": "Destek paketiniz hazır.",
+    "failed": "Vortex destek paketini oluşturamadı.",
+    "buttons": {
+      "open": "Klasörde göster",
+      "cancel": "İptal",
+      "close": "Kapat",
+      "tryAgain": "Tekrar dene"
+    }
+  }
+}
