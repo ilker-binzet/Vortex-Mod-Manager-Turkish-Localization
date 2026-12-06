@@ -18,7 +18,7 @@
   "Mod Type": "Mod Türü",
   "Refresh": "Yenile",
   "Refresh List": "Listeyi Yenile",
-  "Reset to manifest": "Üst Veriye Sıfırla",
+  "Reset to manifest": "Son dağıtımdaki mod seçimine dön",
   "Save": "Kaydet",
   "Sort": "Sırala",
   "Sort Ascending": "Sıralama Artan",
@@ -31,7 +31,7 @@
   "{{ count }} conflicting file": "{{ count }} çakışan dosya",
   "{{ count }} conflicting file_plural": "{{ count }} çakışan dosya",
   "Lua Mods": "Lua Modları",
-  "No Lua Mods Installed": "Herhangian Lua Modu Yüklü Değil",
+  "No Lua Mods Installed": "Yüklü Lua modu yok",
   "Open Load Order Page": "Yükleme Sırası Sayfasını Aç",
   "Purge Mods": "Modları Temizle"
 }

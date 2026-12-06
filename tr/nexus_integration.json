@@ -5,5 +5,15 @@
   "Refresh User Info": "Kullanıcı Bilgilerini Yenile",
   "Retrieve categories": "Kategorileri al",
   "Track": "Takip et",
-  "Untrack": "Takibi bırak"
+  "Untrack": "Takibi bırak",
+  "premium_upsell": {
+    "benefits_title": "Premium üyeliğin sundukları",
+    "benefits": {
+      "downloads": "Uygulamada tek tıkla indirme ve mod güncelleme",
+      "collections": "Tek tıkla koleksiyon kurulumu",
+      "speed": "Hız sınırı olmadan indirme",
+      "ad_free": "Üyeliğinizi iptal etseniz bile ömür boyu reklamsız kullanım"
+    },
+    "unlock": "Tek tıkla kurulumu etkinleştir"
+  }
 }

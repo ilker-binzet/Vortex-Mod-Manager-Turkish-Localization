@@ -1,0 +1,57 @@
+// Yeni Vortex arayüzünün renk değişkenleri; klasik arayüz variables.scss kullanır.
+html:root {
+  --color-zinc-950: #152434;
+  --color-zinc-900: #1B2D40;
+  --color-zinc-800: #22364B;
+  --color-zinc-700: #2B4059;
+  --color-zinc-600: #435A70;
+  --color-zinc-500: #718496;
+  --color-zinc-400: #A9BAC8;
+  --color-zinc-300: #D2DCE4;
+  --color-zinc-200: #E3EAF0;
+  --color-zinc-100: #F4F5F6;
+  --color-zinc-50: #FFFFFF;
+  --color-surface-base: #152434;
+  --color-surface-low: #1B2D40;
+  --color-surface-mid: #22364B;
+  --color-surface-high: #2B4059;
+  --color-neutral-weak: #718496;
+  --color-neutral-subdued: #A9BAC8;
+  --color-neutral-moderate: #D2DCE4;
+  --color-neutral-strong: #F4F5F6;
+  --color-neutral-inverted: #101A26;
+  --color-primary-500: #F47C33;
+  --color-primary-400: #FF9A62;
+  --color-primary-300: #FFC29B;
+  --color-primary-weak: #B85C2F;
+  --color-primary-subdued: #EE544F;
+  --color-primary-moderate: #F47C33;
+  --color-primary-strong: #FFD755;
+  --color-focus-subdued: #FFD755;
+  --font-sans: "Inter", "Segoe UI", sans-serif;
+}
+
+.modern-layout {
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.modern-layout h1,
+.modern-layout h2,
+.modern-layout h3 {
+  font-family: "Montserrat", "Inter", "Segoe UI", sans-serif;
+}
+
+.btn-primary {
+  color: #101A26;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+  color: #101A26;
+}
+
+input[type="range"], input[type="checkbox"], input[type="radio"] {
+  accent-color: #F47C33;
+}
+.modern-layout .nxm-tab-bar-primary .nxm-tab-button-selected {
+  border-bottom-color: #EE544F;
+}

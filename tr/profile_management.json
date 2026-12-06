@@ -8,5 +8,12 @@
   "Stop Manage": "Yönetimi Durdur",
   "Stop Managing": "Yönetimi Durdur",
   "This profile has its own game settings": "Bu profilin kendine ait oyun ayarları var",
-  "This profile has its own save games": "Bu profilin kendine ait oyun kayıtları var"
+  "This profile has its own save games": "Bu profilin kendine ait oyun kayıtları var",
+  "tierZero": {
+    "title": "Deneysel oyun desteği",
+    "warning": "Bu oyunu Seviye 0 desteğiyle eklemek deneysel bir özelliktir. Mod kurabilirsiniz. Koleksiyon indirme ve kurma özellikleri henüz desteklenmiyor.",
+    "dontAskAgain": "Bir daha sorma",
+    "cancel": "Vazgeç",
+    "manage": "Oyunu yönet"
+  }
 }

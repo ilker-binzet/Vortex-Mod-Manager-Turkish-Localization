@@ -1,4 +1,14 @@
 {
   "Extensions": "Eklentiler",
-  "Update Extensions": "Eklentileri Güncelle"
+  "Update Extensions": "Eklentileri Güncelle",
+  "linkDialog": {
+    "title": "Vortex eklenti güncellemeleri mevcut",
+    "intro": "Vortex, kaynağı bilinmeden yüklenmiş eklentiler buldu ve Nexus Mods üzerinde olası alternatiflerini belirledi.",
+    "select": "Değiştirmek istediğiniz eklentileri seçin. Seçilmeyen eklentiler değişmeden kalacak ve bunlar için tekrar sorulmayacak.",
+    "replaceWith": "Şununla değiştir",
+    "buttons": {
+      "later": "Daha sonra",
+      "update": "Seçilenleri güncelle"
+    }
+  }
 }

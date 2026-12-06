@@ -40,5 +40,170 @@
   "Please review the issues and try fixing them manually.": "Lütfen sorunları gözden geçirin ve manuel olarak düzeltmeyi deneyin.",
   "Health check failed": "Sağlık kontrolü başarısız",
   "An error occurred while running the health check. Please try again.": "Sağlık kontrolü çalıştırılırken bir hata oluştu. Lütfen tekrar deneyin.",
-  "Nexus Mod Requirements check completed": "Nexus Mod Gereksinimleri kontrolü tamamlandı"
+  "Nexus Mod Requirements check completed": "Nexus Mod Gereksinimleri kontrolü tamamlandı",
+  "actions": {
+    "install_all": "Tümünü tek tıkla yükle ({{count}})"
+  },
+  "divider": {
+    "and": "Ve",
+    "or": "Veya"
+  },
+  "shared": {
+    "mod_may_be_required_for": "Eksik mod şunun için gerekli olabilir: {{modName}}",
+    "requires_files": "Düzgün çalışması için {{ count }} ek mod dosyasının yüklenmesi gerekir:",
+    "requires_files_plural": "Düzgün çalışması için {{ count }} ek mod dosyasının yüklenmesi gerekir:",
+    "requires_pick": "Düzgün çalışması için {{ count }} ek mod dosyasının seçilmesi gerekir:",
+    "requires_pick_plural": "Düzgün çalışması için {{ count }} ek mod dosyasının seçilmesi gerekir:",
+    "wrong_version_installed": "Düzgün çalışması için mevcut mod dosyasının farklı bir sürümünün yüklenmesi gerekir:",
+    "wrong_version_installed_plural": "Düzgün çalışması için mevcut {{ count }} mod dosyasının farklı sürümlerinin yüklenmesi gerekir:",
+    "wrong_version_enabled": "Düzgün çalışması için yüklü mod dosyasının farklı bir sürümünün etkinleştirilmesi gerekir:",
+    "wrong_version_enabled_plural": "Düzgün çalışması için yüklü {{ count }} mod dosyasının farklı sürümlerinin etkinleştirilmesi gerekir:",
+    "correct_version_uninstalled": "Düzgün çalışması için daha önce indirilen bu mod dosyasının yüklenmesi gerekir:",
+    "correct_version_uninstalled_plural": "Düzgün çalışması için daha önce indirilen {{ count }} mod dosyasının yüklenmesi gerekir:"
+  },
+  "listing": {
+    "title": "Sağlık Kontrolü",
+    "subtitle": "Mod düzeninizi sorunlara karşı gözden geçirin ve gerekirse bunları nasıl çözeceğinizi öğrenin.",
+    "last_updated": "Son güncelleme: {{time}}",
+    "section": {
+      "warning": {
+        "title": "Uyarılar",
+        "description": "Mod düzeninizin bazı bölümlerinin çalışmasını engelleyebilecek sorunlar."
+      },
+      "suggestion": {
+        "title": "Öneriler",
+        "description": "Mod düzeninizi iyileştirebilecek veya isteğe bağlı içerikler ekleyebilecek değişiklikler."
+      },
+      "collapse": "Bölümü daralt",
+      "expand": "Bölümü genişlet"
+    },
+    "item": {
+      "description": "Eksik mod: {{dependencyModName}}",
+      "more_count": "+{{ count }} daha",
+      "missing_for": "Şunun için gerekli mod eksik: {{modName}}",
+      "missing_for_plural": "Şunun için gerekli modlar eksik: {{modName}}",
+      "or_join": "veya"
+    },
+    "no_results_active": {
+      "title": "Sağlık kontrolü başarılı",
+      "message": "Oynamaya hazırsınız"
+    },
+    "no_results_hidden": {
+      "title": "Gizli öğe yok"
+    },
+    "no_results_logged_out": {
+      "title": "Ek kontroller yapılabilir",
+      "message": "Sağlık Kontrolü, gerçekleştirebildiği kontrollerde bir sorun bulmadı. Eksik Nexus Mods gereksinimlerini de kontrol etmek için oturum açın.",
+      "action": "Sağlık Kontrolünü tamamlamak için oturum açın"
+    },
+    "external_mod_install": "Harici mod yükleme",
+    "install_one_click": "Tek tıkla yükle ({{count}})",
+    "install_uninstalled": "Yükle (indirilmiş)",
+    "pick_mod_install": "Yüklenecek modu seç",
+    "premium_banner": {
+      "description": "Gereksinimleri tek tıkla indirin. Sayfa ziyareti veya bekleme yok. <premiumLink>Premium’a geçin</premiumLink>"
+    }
+  },
+  "detail": {
+    "title": {
+      "suggestion": "Öneri",
+      "warning": "Uyarı",
+      "error": "Hata"
+    },
+    "subtitle": {
+      "suggestion": "Mod düzeninizi iyileştirebilecek değişiklikler.",
+      "warning": "Mod düzeninizin bazı bölümlerinin çalışmasını engelleyebilecek sorunlar.",
+      "error": "Bu sorunlar oyununuzun çalışmasını engeller. Oynamadan önce düzeltin."
+    },
+    "was_this_helpful": {
+      "suggestion": "Bu öneri faydalı oldu mu?",
+      "warning": "Bu uyarı faydalı oldu mu?",
+      "error": "Bu hata bildirimi faydalı oldu mu?"
+    },
+    "item": {
+      "may_require_file": "Düzgün çalışması için bu ek mod dosyasının yüklenmesi gerekebilir:",
+      "author_note": "Yazarın notu: {{note}}",
+      "mod_page_source_note": "Bu gereksinim, dosya düzeyindeki gereksinim sisteminden değil mod sayfasından belirlendiğinden sizin kurulumunuz için gerekli olmayabilir. <modLink>Tüm ayrıntılar için mod sayfasını görüntüleyin</modLink>.",
+      "open_external_mod_page": "Harici mod sayfasını aç",
+      "external_hosted_note": "Bu mod Nexus Mods dışında barındırılıyor. Yüklemeden önce açıklamayı kontrol edin.",
+      "after_installing": "Yükledikten sonra Yüklemeyi onayla seçeneğine tıklayın. Harici mod yüklemelerini otomatik olarak algılayamıyoruz.",
+      "confirm_install": "Yüklemeyi onayla",
+      "missing_for": "Şunun için gerekli mod eksik: <modLink>{{modName}}</modLink>",
+      "missing_for_plural": "Şunun için gerekli modlar eksik: <modLink>{{modName}}</modLink>",
+      "install_via_mod_page": "Mod sayfasından yükle",
+      "view_mod_page": "Mod sayfasını görüntüle",
+      "install_one_click": "Tek tıkla yükle",
+      "downloading": "İndiriliyor...",
+      "installing": "Yükleniyor...",
+      "pick_one": "Bunlardan birini seçin",
+      "install_required": "Yükleme gerekli",
+      "different_version_required": "Farklı bir sürümün yüklenmesi gerekiyor",
+      "current_version": "Mevcut sürüm",
+      "required_version": "Gerekli sürüm:",
+      "enable_required": "Gerekli sürümü etkinleştir",
+      "view_in_mods": "Modlar bölümünde görüntüle",
+      "enable_this_version": "Bu sürümü etkinleştir",
+      "install_uninstalled": "Yükle (indirilmiş)",
+      "adult": "Yetişkin",
+      "installed": "Yüklü",
+      "enabled": "Etkin",
+      "disabled": "Devre dışı"
+    },
+    "feedback_modal": {
+      "title": "Bize bildirdiğiniz için teşekkürler",
+      "description": "Neyin yanlış olduğunu bildirerek bu mesajı iyileştirmemize yardımcı olun.",
+      "options": {
+        "incorrect_requirement": "Yanlış gereksinim",
+        "requirement_already_installed": "Gereksinim zaten yüklü",
+        "explanation_was_unclear": "Açıklama anlaşılır değildi",
+        "other": "Diğer"
+      },
+      "buttons": {
+        "cancel": "Atla",
+        "confirm": "Geri bildirim gönder"
+      }
+    }
+  },
+  "author_notes_modal": {
+    "title": "Mod yazarlarının notlarını inceleyin",
+    "description": "Önerilen bazı modların yazarları ek açıklamalar sunmuştur ve bu modlar her zaman gerekli olmayabilir.",
+    "prompt": "Aşağıdaki notları inceleyin ve yüklenecek modları seçin.",
+    "required_for": "İlgili modlar:",
+    "buttons": {
+      "cancel": "İptal",
+      "install": "Seçilenleri yükle ({{count}})"
+    }
+  },
+  "settings": {
+    "title": "Sağlık Kontrolü (Beta)",
+    "description": "Mod listenizdeki sorunları algılayın ve çözüm önerileri alın. Yakında daha fazla kontrol eklenecek.",
+    "mod_requirements": "Eksik mod gereksinimi önerileri",
+    "file_requirements": "Eksik dosya gereksinimi uyarıları"
+  },
+  "premium": {
+    "modal": {
+      "title": {
+        "single": "Web sitesine gitmeden hemen yükleyin.",
+        "all": "Web sitesine gitmeden tüm gereksinimleri hemen yükleyin."
+      },
+      "description": {
+        "single": "Uygulama içinde tek tıkla yükleme bir Premium özelliğidir.\n\nÜcretsiz kullanıcılar indirmeleri, platformun çalışmasına katkı sağlayan reklamların bulunduğu web sitesindeki mod sayfalarından yapar.",
+        "all": "Uygulama içinde tek tıkla yükleme bir Premium özelliğidir.\n\nÜcretsiz kullanıcılar indirmeleri, platformun çalışmasına katkı sağlayan reklamların bulunduğu web sitesindeki mod sayfalarından yapar."
+      },
+      "benefits_title": "Premium ile şunları elde edersiniz:",
+      "benefits": {
+        "downloads": "Uygulama içinde tek tıkla indirme ve mod güncelleme",
+        "collections": "Tek tıkla koleksiyon yükleme",
+        "speed": "Sınırsız indirme hızı",
+        "ad_free": "Daha sonra iptal etseniz bile ömür boyu reklamsız kullanım"
+      },
+      "buttons": {
+        "primary": "Tek tıkla yüklemeyi aç",
+        "secondary": {
+          "single": "Mod sayfasından yükle (ücretsiz)",
+          "all": "Geri dön ve mod sayfalarını aç"
+        }
+      }
+    }
+  }
 }

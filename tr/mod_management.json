@@ -40,7 +40,296 @@
   "The name of the mod.": "Mod adı.",
   "The version of the mod.": "Mod sürümü.",
   "Lua Mods": "Lua Modları",
-  "No Lua Mods Installed": "Herhangian Lua Modu Yüklü Değil",
+  "No Lua Mods Installed": "Yüklü Lua modu yok",
   "Open Load Order Page": "Yükleme Sırası Sayfasını Aç",
-  "Purge Mods": "Modları Temizle"
+  "Purge Mods": "Mod dağıtımını geri al",
+  "collection_update_warning": {
+    "cancel": "Vazgeç",
+    "single": {
+      "title": "Bu mod güncellensin mi?",
+      "intro": "Bu mod şu koleksiyonlarda yer alıyor:",
+      "curator_version": "Her koleksiyon, onu hazırlayan kişinin seçtiği mod sürümünü kullanır.",
+      "caution": "Koleksiyonu hazırlayan kişi bu güncellemeyi öneriyorsa devam edebilirsiniz. Aksi hâlde koleksiyon güncellemeden sonra beklendiği gibi çalışmayabilir.",
+      "acknowledge": "Bu modu güncellemenin koleksiyonumu etkileyebileceğini anlıyorum.",
+      "update_anyway": "Yine de güncelle"
+    },
+    "batch": {
+      "title": "Bu modlar güncellensin mi?",
+      "intro": "Seçili modlardan bazıları şu koleksiyonlarda yer alıyor:",
+      "curator_version": "Her koleksiyon, onu hazırlayan kişinin seçtiği mod sürümünü kullanır.",
+      "caution": "Koleksiyonu hazırlayan kişi bu güncellemeleri öneriyorsa devam edebilirsiniz. Aksi hâlde koleksiyonlar güncellemeden sonra beklendiği gibi çalışmayabilir.",
+      "acknowledge": "Bu modları güncellemenin koleksiyonumu etkileyebileceğini anlıyorum.",
+      "update_all": "Tümünü güncelle",
+      "update_non_collection": "Yalnızca koleksiyon dışındaki modları güncelle"
+    }
+  },
+  "manualInstaller": {
+    "title": "Kurulum klasörünü seçin",
+    "intro": "{{modName}} için oyun dizini içinde bir kurulum klasörü seçin.",
+    "folder": "Klasör",
+    "gameFolder": "Oyun klasörü",
+    "newFolder": "Yeni klasör",
+    "createFolder": "Klasör oluştur",
+    "invalidFolder": "Seçtiğiniz klasör oyun dizininin içinde olmalıdır.",
+    "skipTopFolder": "En üstteki klasörü atla ({{folder}})",
+    "preview": "Dosyaların kurulacağı konum:",
+    "useAsDefault": "Bu oyuna daha sonra kuracağım modlar için de bu klasörü kullan",
+    "dontAskAgain": "Bir daha sorma",
+    "useForAll_one": "Kalan {{count}} mod için de bu klasörü kullan",
+    "useForAll_other": "Kalan {{count}} mod için de bu klasörü kullan",
+    "cancel": "Vazgeç",
+    "install": "Kur",
+    "modFiles": "Mod dosyaları",
+    "gameFolderTree": "Kurulum konumu",
+    "noGameFolder": "Oyun klasörü bulunamadı. Kurulum hedefi olarak yine de oyun klasörünün kendisini veya yeni bir klasörü seçebilirsiniz.",
+    "gameFolderFailed": "Oyun klasörü okunamadı.",
+    "directoryFailed": "Dizin okunamadı.",
+    "renameFolder": "Yeniden adlandır",
+    "deleteFolder": "Sil",
+    "folderName": "Klasör adı",
+    "folderNameEmpty": "Klasör için bir ad girin.",
+    "folderNameDot": "Klasöre “.” veya “..” adı verilemez.",
+    "folderNameTrailingDot": "Klasör adı noktayla bitemez.",
+    "folderNameInvalidCharacter": "Klasör adında şu karakterler kullanılamaz: \\ / : * ? \" < > |",
+    "folderNameTaken": "Bu konumda aynı adı taşıyan bir klasör veya dosya var.",
+    "selectDirectory": "Kurulum hedefi olarak bir klasör seçin.",
+    "result": "Dosyaların kurulacağı konum:",
+    "checking": "Üzerine yazılacak dosyalar denetleniyor…",
+    "statusIncomplete": "Oyunun bazı dosyaları denetlenemedi. Bu nedenle başka bir dosyanın yerini alacak veya bir modla çakışacak dosyalar yeni olarak görünebilir.",
+    "statusNew": "Yeni",
+    "statusReplacesGameFile": "Bir oyun dosyasının yerini alır",
+    "statusReplacesOwnFile": "Bu modun mevcut dosyasının yerini alır",
+    "statusConflictsWithMod": "Şu modla çakışıyor: {{mod}}",
+    "useForAll": "Kalan {{count}} mod için de bu klasörü kullan",
+    "useForAll_plural": "Kalan {{count}} mod için de bu klasörü kullan"
+  },
+  "modsTable": {
+    "label": "Modlar",
+    "noResults": "Aramanızla eşleşen mod yok",
+    "columns": {
+      "name": "Ad",
+      "actions": "İşlemler",
+      "status": "Durum",
+      "version": "Sürüm",
+      "author": "Yazar",
+      "archiveName": "Arşiv adı",
+      "modSize": "Mod boyutu",
+      "category": "Kategori",
+      "modType": "Mod türü",
+      "source": "Kaynak",
+      "collection": "Koleksiyon",
+      "installTime": "Kurulum tarihi",
+      "enabledTime": "Etkinleştirme tarihi",
+      "downloadTime": "İndirme tarihi"
+    },
+    "values": {
+      "unknown": "Bilinmiyor",
+      "notInstalled": "Kurulu değil",
+      "never": "Hiçbir zaman"
+    },
+    "groups": {
+      "neverInstalled": "Hiç kurulmadı",
+      "uninstalled": "Kurulumu kaldırıldı",
+      "installing": "Kuruluyor",
+      "enabled": "Etkin",
+      "disabled": "Devre dışı",
+      "updateAvailable": "Güncelleme var",
+      "upToDate": "Güncel",
+      "noCollection": "Koleksiyonu yok",
+      "noAuthor": "Yazar belirtilmemiş",
+      "noArchiveName": "Arşiv adı yok",
+      "noCategory": "Kategori yok",
+      "noModType": "Mod türü belirtilmemiş",
+      "noSource": "Kaynak belirtilmemiş",
+      "noValue": "Değer yok"
+    },
+    "views": {
+      "all": "Tüm modlar",
+      "status": "Durum",
+      "updates": "Güncellemeler",
+      "categories": "Kategoriler",
+      "collections": "Koleksiyonlar"
+    },
+    "toolbar": {
+      "views": "Görünümler",
+      "giveFeedback": "Geri bildirim gönder",
+      "viewOptions": "Görünüm seçenekleri",
+      "search": "Ara",
+      "editViewOptions": "Görünüm seçeneklerini düzenle"
+    },
+    "displayOptions": {
+      "groupBy": "Gruplama ölçütü",
+      "noGrouping": "Gruplama yok",
+      "toggleColumns": "Gösterilecek sütunlar"
+    },
+    "selection": {
+      "count": "{{count}} öğe seçildi",
+      "count_plural": "{{count}} öğe seçildi",
+      "enabled": "Seçili modların etkinlik durumu",
+      "actions": "Seçili modlar için işlemler"
+    },
+    "version": {
+      "defaultVariant": "varsayılan",
+      "switchVersion": "Sürümü veya çeşidi değiştir",
+      "versions": "Sürümler",
+      "removeVersion": "Sürümü kaldır"
+    },
+    "update": {
+      "updateTo": "{{version}} sürümüne güncelle",
+      "sourceUnknown": {
+        "title": "Modun kaynağı bilinmiyor",
+        "body": "Vortex bu modun kaynağını bilmediği için güncellemelerini denetleyemiyor."
+      },
+      "notIdentified": {
+        "title": "Mod tanımlanamadı",
+        "body": "Vortex bu modu tanımlayamadı. Güncellemeleri denetleme ve modu koleksiyonlara ekleme gibi özellikler kullanılamıyor."
+      },
+      "chooseFile": {
+        "title": "Güncelleme dosyasını seçin",
+        "body": "Vortex uygun güncelleme dosyasını otomatik olarak belirleyemedi."
+      }
+    },
+    "collectionRevision": {
+      "updateTo": "{{revision}} revizyonuna güncelle"
+    },
+    "changelog": {
+      "view": "Değişiklik geçmişini görüntüle",
+      "title": "Değişiklik geçmişi",
+      "newestVersion": "En yeni sürüm",
+      "loading": "Değişiklik geçmişi yükleniyor",
+      "loadFailed": "Değişiklik geçmişi yüklenemedi",
+      "noneForRevision": "Bu revizyon için değişiklik geçmişi yok"
+    },
+    "rowActions": {
+      "installDescription": "Modu oyununuza kurar. Kurulumdan sonra modu etkinleştirebilir veya devre dışı bırakabilirsiniz.",
+      "installing": "Kuruluyor…",
+      "uninstalling": "Kurulum kaldırılıyor…",
+      "installMod": "{{name}} modunu kur",
+      "enabled": "{{name}} etkin",
+      "menu": "{{name}} için işlemler"
+    },
+    "cancel": "Vazgeç",
+    "actions": {
+      "addToCollection": "Koleksiyona ekle",
+      "removeFromCollection": "Koleksiyondan çıkar",
+      "install": "Kur",
+      "unpack": "Dosyaları olduğu gibi çıkar",
+      "reinstall": "Yeniden kur",
+      "uninstall": "Kurulumu kaldır",
+      "removeRelated": "İlişkili modları kaldır",
+      "remove": "Kaldır",
+      "checkForUpdates": "Güncellemeleri denetle",
+      "applyCollectionRules": "Koleksiyon kurallarını uygula",
+      "editCollection": "Koleksiyonu düzenle",
+      "manageFileConflicts": "Dosya çakışmalarını yönet",
+      "installRecommendations": "Önerilen modları yükle",
+      "openInFileManager": "Dosya yöneticisinde aç",
+      "openArchive": "Arşivi aç",
+      "openOnNexusMods": "Nexus Mods’ta aç",
+      "combine": "Birleştir",
+      "track": "Takibe al",
+      "untrack": "Takibi bırak",
+      "refreshContent": "İçeriği yenile",
+      "fixMissingIds": "Eksik kimlikleri düzelt",
+      "generateModReport": "Mod raporu oluştur"
+    },
+    "collectionGroup": {
+      "view": "Koleksiyonu görüntüle",
+      "remove": "Kaldır"
+    },
+    "collectionHoverCard": {
+      "modCount": "{{count}} mod",
+      "modCount_plural": "{{count}} mod"
+    },
+    "disableShared": {
+      "title": "Modlar devre dışı bırakılsın mı?",
+      "shared": "{{count}} mod şu koleksiyonlarda da kullanılıyor: {{collections}}",
+      "shared_plural": "{{count}} mod şu koleksiyonlarda da kullanılıyor: {{collections}}",
+      "caution": "Bu modları devre dışı bırakmak diğer koleksiyonları etkileyebilir. Sorun yaşamamak için ortak modları etkin bırakın.",
+      "keepShared": "Ortak modları etkin bırak",
+      "disableAll": "Tüm modları devre dışı bırak"
+    },
+    "deleteView": {
+      "body": "“{{name}}” görünümü silinsin mi? Görünüm ve ona yaptığınız özelleştirmeler kalıcı olarak silinir. Modlarınız korunur."
+    },
+    "viewName": {
+      "createIntro": "Görünüme bir ad verin. Mevcut filtreler, sıralama, gruplama ve sütunlar bu görünüme kaydedilir. Daha sonra yaptığınız değişiklikler de saklanır.",
+      "renameIntro": "Görünüme yeni bir ad verin. Sütunlarınız, gruplamanız ve filtreleriniz korunur.",
+      "placeholder": "Örn. Yazara göre"
+    },
+    "properties": {
+      "label": "Özellikler",
+      "general": "Genel",
+      "advanced": "Gelişmiş",
+      "toggle": "Özellikler",
+      "manageCategories": "Kategorileri yönet",
+      "open": "Özellikler",
+      "noSelection": "Özelliklerini görmek için bir mod seçin",
+      "count": "{{count}} mod seçildi",
+      "count_plural": "{{count}} mod seçildi",
+      "byAuthor": "Yazar: {{author}}",
+      "adult": "Yetişkin içeriği",
+      "showDescription": "Açıklamayı göster",
+      "copy": "Kopyala: {{label}}",
+      "copied": "Panoya kopyalandı",
+      "copyFailed": "Panoya kopyalanamadı",
+      "category": "Kategori",
+      "categoryHint": "Mod listenizi düzenlemek için bu modun kategorisini değiştirebilirsiniz. Bu seçim yalnızca Vortex’te geçerlidir.",
+      "categoryHint_plural": "Mod listenizi düzenlemek için bu modların kategorisini değiştirebilirsiniz. Bu seçim yalnızca Vortex’te geçerlidir.",
+      "notes": "Notlar",
+      "notesHint": "Bu modla ilgili hatırlamak istediğiniz bilgileri buraya yazabilirsiniz. Notlarınızı yalnızca siz görebilirsiniz.",
+      "notesHint_plural": "Bu modlarla ilgili hatırlamak istediğiniz bilgileri buraya yazabilirsiniz. Notlarınızı yalnızca siz görebilirsiniz.",
+      "source": "Kaynak",
+      "sourceHint": "Bu modu edindiğiniz kaynak. Vortex güncellemeleri burada denetler.",
+      "sourceHint_plural": "Bu modları edindiğiniz kaynak. Vortex güncellemeleri burada denetler.",
+      "website": "Web sitesi",
+      "websiteInvalid": "https://example.com gibi tam bir adres girin.",
+      "invalid": "Geçerli bir değer girin.",
+      "openWebsite": "Tarayıcıda aç",
+      "various": "Birden fazla değer",
+      "none": "Yok",
+      "modType": "Mod türü",
+      "modTypeHint": "Mod dosyalarının nereye ve nasıl dağıtılacağını belirler. Mod özel bir tür gerektirmiyorsa “Varsayılan” seçeneğini kullanın.",
+      "modTypeDefault": "Varsayılan",
+      "deploysTo": "Dağıtım konumu",
+      "modTypeId": "Mod türü kimliği",
+      "gameSection": "Oyun bölümü",
+      "gameSectionHint": "Modun Nexus Mods’ta yayımlandığı oyun bölümü. Modu başka bir oyunun sayfasından indirdiyseniz güncellemelerin bulunabilmesi için o oyunu seçin.",
+      "version": "Sürüm",
+      "installTime": "Kurulum tarihi",
+      "downloadTime": "İndirme tarihi",
+      "enabledTime": "Etkinleştirme tarihi",
+      "nexusModId": "Nexus Mods kimliği",
+      "nexusCollectionId": "Nexus Mods koleksiyon kimliği",
+      "notPublished": "Yayımlanmadı",
+      "collections": "Koleksiyonlar",
+      "archiveName": "Arşiv adı",
+      "variant": "Çeşit",
+      "nexusFileId": "Nexus Mods dosya kimliği"
+    },
+    "filters": {
+      "filter": "Filtrele",
+      "status": "Durum",
+      "enabled": "Etkin",
+      "disabled": "Devre dışı",
+      "uninstalled": "Kurulumu kaldırıldı",
+      "comingSoon": "Yakında daha fazla filtre eklenecek…",
+      "resetCount": "{{count}} filtreyi sıfırla",
+      "resetCount_plural": "{{count}} filtreyi sıfırla",
+      "resetStatus": "Durum filtresini sıfırla",
+      "clearStatus": "Durum filtresini temizle",
+      "statusCount": "{{count}} durum türü",
+      "statusCount_plural": "{{count}} durum türü",
+      "noResults": "Filtrelerinizle eşleşen mod yok"
+    },
+    "editedView": {
+      "resetHint": "Değişikliklerinizi geri alır ve bu görünümü varsayılan ayarlarına döndürür.",
+      "saveHint": "Mevcut filtreleri, sıralamayı, gruplamayı ve sütunları daha sonra açabileceğiniz bir görünüm olarak kaydeder."
+    }
+  },
+  "modsDropTarget": {
+    "title": "Mod eklemek için dosyaları buraya bırakın",
+    "archives": "Arşivler (.zip, .rar, .7z) listenize mod olarak eklenir.",
+    "files": "Tek tek dosyalar ve klasörler eklenmeden önce mod olarak paketlenir."
+  }
 }
