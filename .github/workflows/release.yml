@@ -1,0 +1,83 @@
+name: Türkçe dil paketini yayımla
+
+on:
+  push:
+    branches: [main]
+    paths: [info.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: release-${{ github.sha }}
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Sürüm numarasını ve etiketi denetle
+        id: version
+        shell: bash
+        run: |
+          version=$(jq -er '.version | select(test("^[0-9]+(\\.[0-9]+){1,3}$"))' info.json)
+          tag="v$version"
+          echo "TAG=$tag" >> "$GITHUB_ENV"
+          if git rev-parse --verify --quiet "refs/tags/$tag" >/dev/null; then
+            draft=$(gh release view "$tag" --json isDraft --jq .isDraft)
+            if [[ "$draft" == false ]]; then
+              echo "$tag zaten yayımlanmış."
+              echo "published=true" >> "$GITHUB_OUTPUT"
+            else
+              test "$(git rev-list -1 "$tag")" = "$GITHUB_SHA"
+            fi
+          fi
+
+      - name: Testleri çalıştır ve kurulum paketini oluştur
+        if: steps.version.outputs.published != 'true'
+        run: |
+          python -m unittest discover -s tests
+          node --check index.cjs
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from zipfile import ZipFile, ZIP_DEFLATED
+
+          files = [Path(name) for name in ("info.json", "index.cjs", "LICENSE", "Interaktif Kurulum.bat")]
+          files.extend(sorted(Path("tr").glob("*.json")))
+          assert Path("tr/common.json") in files
+          with ZipFile("TRFile.zip", "w", ZIP_DEFLATED) as archive:
+              for path in files:
+                  data = path.read_bytes()
+                  if path.suffix == ".json":
+                      json.loads(data)
+                  if path.suffix == ".bat":
+                      data = data.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
+                  archive.writestr(path.as_posix(), data)
+          PY
+
+      - name: Türkçe sürüm notlarıyla yayımla
+        if: steps.version.outputs.published != 'true'
+        run: |
+          notes="releases/$TAG.md"
+          if [[ ! -s "$notes" ]]; then
+            notes="$RUNNER_TEMP/surum.md"
+            previous=$(git describe --tags --abbrev=0 --match 'v[0-9]*' HEAD^)
+            git log --no-merges --format='- %s' "$previous..HEAD" > "$notes"
+            echo >> "$notes"
+            echo "[Tüm değişiklikler]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/$previous...$TAG)" >> "$notes"
+          fi
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --target "$GITHUB_SHA" --title "$TAG" --notes-file "$notes" --draft
+          fi
+          test "$(gh release view "$TAG" --json isDraft --jq .isDraft)" = true
+          test "$(gh release view "$TAG" --json targetCommitish --jq .targetCommitish)" = "$GITHUB_SHA"
+          gh release upload "$TAG" TRFile.zip --clobber
+          gh release edit "$TAG" --draft=false
